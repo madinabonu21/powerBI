@@ -1,0 +1,52 @@
+1.	What is Power BI, and what are its three main components?
+Answer:
+Power BI is a software developed by Microsoft that helps you to turn raw data into clear and useful information. It helps to create interactive charts, reports and dashboards so you can easily understand your data. 
+Three main components of power BI are:
+•	Power BI desktop
+•	Power BI mobile 
+•	Power BI service 
+2.	Name two business use cases for Power BI dashboards.
+•	Sales performance monitoring 
+•	Financial reporting and budget analysis 
+3.	How do you download and install Power BI Desktop?
+I download Power BI Desktop directly from the Microsoft Store by searching for “Power BI Desktop” and clicking Get. The installation will start automatically, and the app stay updated through the store. Once installed, I open it from the Start Menu and begin creating reports.
+4.	What is the difference between Power BI Desktop and Power BI Service?
+Power BI desktop where you can create reports, connect data, build models, and design visuals.
+Power BI service where you can is the online platform where you publish, share, and view those reports and dashboards, collaborate with others
+5.	What file extension does a Power BI project use?
+A Power BI project uses the .pbix file extension.
+6.	Explain the role of Power Query in Power BI.
+Power Query is the tool in Power BI used for importing, cleaning, and transforming data before it goes into the data model.
+7.	Why would a business prefer Power BI over Excel for reporting?
+A business may prefer Power BI over Excel because Power BI can handle much larger datasets and provides interactive, real-time dashboards that update automatically.
+8.	Describe one limitation of the free version of Power BI.
+One limitation of the free version of Power BI is that you cannot share dashboards or reports with others in the Power BI Service.
+9.	What is a "published report" in Power BI Service?
+A published report is a Power BI report that has been uploaded from Power BI Desktop to the Power BI Service.
+10.	How does Power BI Mobile enhance accessibility?
+Power BI Mobile allows users to view and interact with dashboards and reports on smartphones and tablets. It provides real-time access to insights from anywhere, ensuring decision-makers can monitor performance on the go.
+11.	Compare Power BI with Tableau—pros and cons.
+•	Power BI – affordable, strong for Microsoft ecosystem, for medium sized datasets
+•	Tableau – more expensive, very flexible, supports many sources, Handles large datasets efficiently
+
+12.	Explain how Power BI integrates with Azure services.
+•	Azure SQL Database / SQL Data Warehouse 
+•	Azure Data Lake 
+•	Azure Analysis Services 
+•	Azure Machine Learning
+13.	What are "gateways" in Power BI, and when are they needed?
+A gateway is a bridge that connects on-premises data sources to Power BI in the cloud.
+•	Needed when your data is inside the company network and not directly accessible from the cloud.
+•	Ensures secure data transfer and scheduled refresh without exposing internal systems.
+14.	How would you convince a company to adopt Power BI? (ROI argument)
+•	Reducing reporting time — automated dashboards replace manual Excel reports.
+•	Improving decision-making — real-time insights allow faster corrective actions.
+•	Lowering costs — affordable licensing compared to competitors.
+•	Enhancing collaboration — shared dashboards reduce miscommunication.
+
+15.	What security features does Power BI offer for sensitive data?
+•	Row-Level Security (RLS) – restricts data access per user.
+•	Azure Active Directory integration – manages authentication and permissions.
+•	Data encryption – both at rest and in transit.
+•	Sensitivity labels – classify and protect confidential data.
+•	Audit logs and monitoring – track user activity for compliance.
